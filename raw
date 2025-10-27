@@ -1,6 +1,6 @@
 -- Put this inside a ScreenGui > LocalScript in StarterGui
 
-local DISCORD_LINK = "https://discord.gg/7J2Q56Vf"
+local DISCORD_LINK = "https://discord.gg/RPgJn8JD"
 
 --// Create GUI
 local ScreenGui = Instance.new("ScreenGui")
